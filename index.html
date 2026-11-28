@@ -132,6 +132,72 @@
   .pcard .cc-title{font-size:19px;font-weight:700;color:var(--ink);line-height:1.25}
   .pcard .pc-tag{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
   .pcard .cc-meta{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;font-weight:700;color:var(--orange);margin-top:8px;display:block}
+
+  /* ===== quick actions + category tabs ===== */
+  .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 0}
+  .qk{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:13px 10px;text-decoration:none;color:var(--ink);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:15px;line-height:1.25;text-align:center}
+  .qk:first-child{background:var(--orange);border-color:var(--orange);color:#fff}
+  .qk svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .qk:not(:first-child) svg{stroke:var(--orange)}
+  .qk:hover{border-color:var(--orange)}
+  .qk:first-child:hover{background:var(--orange-d)}
+  .br-h{text-align:center;margin:40px 0 0}
+  .br-sub{text-align:center;color:var(--muted);font-size:16px;margin:6px auto 0;max-width:560px}
+  .ctabs-wrap{position:sticky;top:0;z-index:20;background:var(--paper);padding-top:18px;margin-top:4px}
+  .ctabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end}
+  .ctabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 8px;text-decoration:none;
+    color:var(--ink);background:var(--card);border:1px solid var(--line);border-bottom:none;border-top:4px solid var(--c);
+    border-radius:12px 12px 0 0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;font-weight:700;line-height:1.2}
+  .ctabs .ct-emo{font-size:22px;line-height:1.1}
+  .ctabs a[aria-selected="true"]{background:var(--c);color:#fff;border-color:var(--c);padding-bottom:12px}
+  .ctabs a:hover{background:var(--t)}
+  .ctabs a[aria-selected="true"]:hover{background:var(--c)}
+  .ctabs a:focus-visible,.qk:focus-visible,.crow:focus-visible,.br-all button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+  .cpanel{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:0 0 14px 14px;
+    padding:6px 18px 8px;scroll-margin-top:96px}
+  .cpanel[hidden]{display:none}
+  .cp-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:12px 0 6px;
+    border-bottom:1px solid var(--line)}
+  .cp-head h3{margin:0;font-size:21px;color:var(--c)}
+  .cp-head p{margin:0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted)}
+  .cp-rows{display:grid;grid-template-columns:1fr}
+  .crow{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;padding:12px 0;
+    border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+  .cp-rows .crow:last-child{border-bottom:none}
+  .cr-th{width:76px;height:76px;border-radius:10px;object-fit:cover;display:block;background:#FFEFE0}
+  .cr-emo{display:flex;align-items:center;justify-content:center;font-size:36px}
+  .cr-title{display:block;font-size:18px;font-weight:700;line-height:1.25}
+  .crow:hover .cr-title{color:var(--orange)}
+  .cr-new{display:inline-block;vertical-align:2px;margin-left:7px;background:var(--green);color:#fff;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:700;padding:1px 8px;border-radius:20px}
+  .cr-tag{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:3px}
+  .cr-n{text-align:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--muted);line-height:1.2;min-width:52px}
+  .cr-n b{display:block;font-size:19px;color:var(--orange)}
+  .br-all{text-align:center;margin:16px 0 0}
+  .br-all button{background:none;border:none;border-bottom:2px solid var(--green);color:var(--orange);font-family:Georgia,serif;
+    font-size:16px;font-weight:700;padding:4px 2px;cursor:pointer}
+  .browse.show-all .cpanel{display:block;margin-bottom:18px;border-radius:14px}
+  .browse.show-all .ctabs a[aria-selected="true"]{background:var(--card);color:var(--ink);border-color:var(--line);border-top-color:var(--c);padding-bottom:8px}
+  @media(min-width:760px){
+    .cp-rows{grid-template-columns:1fr 1fr;column-gap:28px}
+    .cp-rows .crow:nth-last-child(2):nth-child(odd){border-bottom:none}
+    .ctabs a{flex-direction:row;justify-content:center;gap:8px;font-size:15px;padding:12px 6px 10px}
+    .ctabs a[aria-selected="true"]{padding-bottom:14px}
+  }
+  @media(max-width:600px){
+    .quick{gap:8px}
+    .qk{flex-direction:column;gap:5px;font-size:13px;padding:11px 6px}
+    .cpanel{padding:4px 12px 6px}
+    .crow{grid-template-columns:64px 1fr auto;gap:11px}
+    .cr-th{width:64px;height:64px}
+    .cr-emo{font-size:30px}
+    .cr-title{font-size:16.5px}
+    .cr-tag{font-size:13px}
+  }
+  @media(max-width:360px){.ctabs .ct-lab{font-size:11.5px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 
 </head>
@@ -160,15 +226,21 @@
   </div>
 </header>
 <main class="wrap">
-  <p class="intro" style="text-align:center;margin-top:28px">Pick a category to see free, full recipes with step-by-step instructions. The complete collection of 1,100+ recipes &mdash; with audio cook-along, grocery lists and favourites &mdash; is in the app.</p>
-  <h2 class="sec-h">Holiday &amp; Special Collections<span class="pill">NEW</span></h2>
-  <p class="sec-h" style="margin-top:4px;color:var(--muted);font-size:16px">490 new recipes from our family &amp; holiday cookbooks</p>
-  <div class="pgrid"><a class="pcard" href="all-in-one-holiday.html"><img src="collection-holiday-thumb.jpg" alt="All-in-One Holiday recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">All-in-One Holiday</span><span class="pc-tag">Halloween, Thanksgiving &amp; Christmas favorites, plus edible gifts</span><span class="cc-meta">72 recipes</span></span></a><a class="pcard" href="food-for-thought.html"><img src="collection-food-for-thought-thumb.jpg" alt="Food for Thought Party Bites recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Food for Thought Party Bites</span><span class="pc-tag">Easy crowd-pleasers for game nights and parties</span><span class="cc-meta">29 recipes</span></span></a><a class="pcard" href="cook-together-kids.html"><img src="collection-cook-together-thumb.jpg" alt="Cook Together with Kids recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Cook Together with Kids</span><span class="pc-tag">Fun recipes split into Kid Jobs and Grown-Up Jobs</span><span class="cc-meta">51 recipes</span></span></a><a class="pcard" href="christmas-food-for-thought.html"><img src="collection-christmas-thumb.jpg" alt="Christmas Food for Thought recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Christmas Food for Thought</span><span class="pc-tag">Festive dips, bakes, mains &amp; holiday drinks</span><span class="cc-meta">43 recipes</span></span></a><a class="pcard" href="soccer-game-day.html"><img src="collection-soccer-thumb.jpg" alt="Soccer Game-Day Recipes recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Soccer Game-Day Recipes</span><span class="pc-tag">Themed snacks and drinks for watch parties</span><span class="cc-meta">31 recipes</span></span></a><a class="pcard" href="teens-life-skills.html"><img src="collection-teens-thumb.jpg" alt="Life Skills Cooking for Teens recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Life Skills Cooking for Teens</span><span class="pc-tag">Home-alone, family-night, dorm and camp recipes</span><span class="cc-meta">34 recipes</span></span></a><a class="pcard" href="seniors-easy-cooking.html"><img src="collection-seniors-thumb.jpg" alt="Easy Cooking for Seniors recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Easy Cooking for Seniors</span><span class="pc-tag">Simple comfort food for one or two</span><span class="cc-meta">40 recipes</span></span></a><a class="pcard" href="thanksgiving.html"><img src="collection-thanksgiving-thumb.jpg" alt="Thanksgiving Made Easy recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Thanksgiving Made Easy</span><span class="pc-tag">Small-gathering feasts and leftover makeovers</span><span class="cc-meta">30 recipes</span></span></a><a class="pcard" href="dry-mix-pantry.html"><img src="collection-dry-mix-thumb.jpg" alt="Dry Mix Pantry &amp; Gifts in a Jar recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Dry Mix Pantry &amp; Gifts in a Jar</span><span class="pc-tag">100 homemade seasoning, baking, soup and drink mixes</span><span class="cc-meta">100 recipes</span></span></a><a class="pcard" href="st-patricks-irish.html"><img src="collection-irish-thumb.jpg" alt="Irish &amp; St. Patrick&#x27;s Day recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Irish &amp; St. Patrick's Day</span><span class="pc-tag">Irish pub classics, soda bread and lucky green treats</span><span class="cc-meta">30 recipes</span></span></a><a class="pcard" href="easter.html"><img src="collection-easter-thumb.jpg" alt="Easter Made Easy recipes" loading="lazy" width="560" height="418"><span class="pc-body"><span class="cc-title">Easter Made Easy</span><span class="pc-tag">Brunch, feast and spring celebration recipes</span><span class="cc-meta">30 recipes</span></span></a></div>
+<!-- ===== Quick actions + category tabs (site reorganised Nov 2026) ===== -->
+  <div class="quick" aria-label="Quick links">
+    <a class="qk" href="#" onclick="goToStore(event)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span>Get the free app</span></a>
+    <a class="qk" href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM?tag=cookbook090e-21" target="_blank" rel="noopener sponsored"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.8-1.3 5.5-1.3 8 .5v14c-2.5-1.8-5.2-1.8-8-.5zM20 5.5c-2.8-1.3-5.5-1.3-8 .5v14c2.5-1.8 5.2-1.8 8-.5z"/></svg><span>Our cookbooks</span></a>
+    <a class="qk" href="#signup"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span>Recipes by email</span></a>
+  </div>
 
-  <h2 class="sec-h">Everyday Cooking</h2>
-  <div class="grid"><a class="catcard" href="baking-desserts.html"><span class="cc-title">Baking &amp; Desserts</span><span class="cc-meta">133 recipes</span></a><a class="catcard" href="cooking-for-beginners.html"><span class="cc-title">Cooking for Beginners</span><span class="cc-meta">41 recipes</span></a><a class="catcard" href="instant-pot-recipes.html"><span class="cc-title">Instant Pot Recipes</span><span class="cc-meta">100 recipes</span></a><a class="catcard" href="kids-lunch-box.html"><span class="cc-title">Kids Lunch Box</span><span class="cc-meta">43 recipes</span></a><a class="catcard" href="non-vegetarian.html"><span class="cc-title">Non-Vegetarian</span><span class="cc-meta">85 recipes</span></a><a class="catcard" href="party-snacks.html"><span class="cc-title">Party Snacks</span><span class="cc-meta">117 recipes</span></a><a class="catcard" href="salads.html"><span class="cc-title">Salads</span><span class="cc-meta">41 recipes</span></a><a class="catcard" href="superfoods-seeds.html"><span class="cc-title">Superfoods &amp; Seeds</span><span class="cc-meta">96 recipes</span></a><a class="catcard" href="vegan-snacks.html"><span class="cc-title">Vegan Snacks</span><span class="cc-meta">44 recipes</span></a></div>
+  <section id="browse" class="browse" aria-labelledby="browse-h">
+    <h2 id="browse-h" class="br-h">What are you cooking for?</h2>
+    <p class="br-sub">Pick a category to see its collections. Each one has free recipes to try, and the full collection of 1,100+ is in the app.</p>
+    <div class="ctabs-wrap"><div class="ctabs" role="tablist" aria-label="Recipe categories"><a role="tab" id="tab-holidays" href="#holidays" aria-controls="holidays" aria-selected="true" style="--c:#A82A2F;--t:#FBEDEC"><span class="ct-emo" aria-hidden="true">🎄</span><span class="ct-lab">Holidays</span></a><a role="tab" id="tab-family" href="#family" aria-controls="family" aria-selected="false" style="--c:#9A5B00;--t:#FBF1E2"><span class="ct-emo" aria-hidden="true">🏡</span><span class="ct-lab">Family</span></a><a role="tab" id="tab-party" href="#party" aria-controls="party" aria-selected="false" style="--c:#C44E20;--t:#FCEEE7"><span class="ct-emo" aria-hidden="true">🎉</span><span class="ct-lab">Party</span></a><a role="tab" id="tab-healthy" href="#healthy" aria-controls="healthy" aria-selected="false" style="--c:#3F7432;--t:#EDF4EA"><span class="ct-emo" aria-hidden="true">🥦</span><span class="ct-lab">Healthy</span></a><a role="tab" id="tab-everyday" href="#everyday" aria-controls="everyday" aria-selected="false" style="--c:#6B4429;--t:#F4EDE7"><span class="ct-emo" aria-hidden="true">🍲</span><span class="ct-lab">Everyday</span></a></div></div>
+    <section class="cpanel" role="tabpanel" id="holidays" aria-labelledby="tab-holidays" style="--c:#A82A2F;--t:#FBEDEC"><div class="cp-head"><h3>Holiday recipes</h3><p>5 collections, 205 recipes</p></div><div class="cp-rows"><a class="crow" href="all-in-one-holiday.html"><img class="cr-th" src="collection-holiday-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">All-in-One Holiday<span class="cr-new">New</span></span><span class="cr-tag">Halloween, Thanksgiving &amp; Christmas favorites, plus edible gifts</span></span><span class="cr-n"><b>72</b>recipes</span></a><a class="crow" href="christmas-food-for-thought.html"><img class="cr-th" src="collection-christmas-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Christmas Food for Thought<span class="cr-new">New</span></span><span class="cr-tag">Festive dips, bakes, mains &amp; holiday drinks</span></span><span class="cr-n"><b>43</b>recipes</span></a><a class="crow" href="thanksgiving.html"><img class="cr-th" src="collection-thanksgiving-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Thanksgiving Made Easy<span class="cr-new">New</span></span><span class="cr-tag">Small-gathering feasts and leftover makeovers</span></span><span class="cr-n"><b>30</b>recipes</span></a><a class="crow" href="st-patricks-irish.html"><img class="cr-th" src="collection-irish-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Irish &amp; St. Patrick's Day<span class="cr-new">New</span></span><span class="cr-tag">Irish pub classics, soda bread and lucky green treats</span></span><span class="cr-n"><b>30</b>recipes</span></a><a class="crow" href="easter.html"><img class="cr-th" src="collection-easter-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Easter Made Easy<span class="cr-new">New</span></span><span class="cr-tag">Brunch, feast and spring celebration recipes</span></span><span class="cr-n"><b>30</b>recipes</span></a></div></section><section class="cpanel" role="tabpanel" id="family" aria-labelledby="tab-family" style="--c:#9A5B00;--t:#FBF1E2"><div class="cp-head"><h3>Kids, teens & seniors</h3><p>5 collections, 209 recipes</p></div><div class="cp-rows"><a class="crow" href="cook-together-kids.html"><img class="cr-th" src="collection-cook-together-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Cook Together with Kids<span class="cr-new">New</span></span><span class="cr-tag">Fun recipes split into Kid Jobs and Grown-Up Jobs</span></span><span class="cr-n"><b>51</b>recipes</span></a><a class="crow" href="kids-lunch-box.html"><span class="cr-th cr-emo" style="background:#FBF1E2" aria-hidden="true">🥪</span><span class="cr-txt"><span class="cr-title">Kids Lunch Box</span><span class="cr-tag">Lunch box ideas and snacks kids will eat</span></span><span class="cr-n"><b>43</b>recipes</span></a><a class="crow" href="teens-life-skills.html"><img class="cr-th" src="collection-teens-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Life Skills Cooking for Teens<span class="cr-new">New</span></span><span class="cr-tag">Home-alone, family-night, dorm and camp recipes</span></span><span class="cr-n"><b>34</b>recipes</span></a><a class="crow" href="seniors-easy-cooking.html"><img class="cr-th" src="collection-seniors-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Easy Cooking for Seniors<span class="cr-new">New</span></span><span class="cr-tag">Simple comfort food for one or two</span></span><span class="cr-n"><b>40</b>recipes</span></a><a class="crow" href="cooking-for-beginners.html"><span class="cr-th cr-emo" style="background:#FBF1E2" aria-hidden="true">🍝</span><span class="cr-txt"><span class="cr-title">Cooking for Beginners</span><span class="cr-tag">Easy first recipes like grain bowls and one-pot pasta</span></span><span class="cr-n"><b>41</b>recipes</span></a></div></section><section class="cpanel" role="tabpanel" id="party" aria-labelledby="tab-party" style="--c:#C44E20;--t:#FCEEE7"><div class="cp-head"><h3>Party & game day</h3><p>3 collections, 177 recipes</p></div><div class="cp-rows"><a class="crow" href="food-for-thought.html"><img class="cr-th" src="collection-food-for-thought-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Food for Thought Party Bites<span class="cr-new">New</span></span><span class="cr-tag">Easy crowd-pleasers for game nights and parties</span></span><span class="cr-n"><b>29</b>recipes</span></a><a class="crow" href="soccer-game-day.html"><img class="cr-th" src="collection-soccer-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Soccer Game-Day Recipes<span class="cr-new">New</span></span><span class="cr-tag">Themed snacks and drinks for watch parties</span></span><span class="cr-n"><b>31</b>recipes</span></a><a class="crow" href="party-snacks.html"><span class="cr-th cr-emo" style="background:#FCEEE7" aria-hidden="true">🥨</span><span class="cr-txt"><span class="cr-title">Party Snacks</span><span class="cr-tag">Popcorn balls, dipped pretzels and party nibbles</span></span><span class="cr-n"><b>117</b>recipes</span></a></div></section><section class="cpanel" role="tabpanel" id="healthy" aria-labelledby="tab-healthy" style="--c:#3F7432;--t:#EDF4EA"><div class="cp-head"><h3>Healthy & veggie</h3><p>3 collections, 181 recipes</p></div><div class="cp-rows"><a class="crow" href="salads.html"><span class="cr-th cr-emo" style="background:#EDF4EA" aria-hidden="true">🥗</span><span class="cr-txt"><span class="cr-title">Salads</span><span class="cr-tag">Fresh salads for every season</span></span><span class="cr-n"><b>41</b>recipes</span></a><a class="crow" href="superfoods-seeds.html"><span class="cr-th cr-emo" style="background:#EDF4EA" aria-hidden="true">🥑</span><span class="cr-txt"><span class="cr-title">Superfoods &amp; Seeds</span><span class="cr-tag">Quinoa, chia and other nourishing ingredients</span></span><span class="cr-n"><b>96</b>recipes</span></a><a class="crow" href="vegan-snacks.html"><span class="cr-th cr-emo" style="background:#EDF4EA" aria-hidden="true">🥕</span><span class="cr-txt"><span class="cr-title">Vegan Snacks</span><span class="cr-tag">Plant-based bites and appetizers</span></span><span class="cr-n"><b>44</b>recipes</span></a></div></section><section class="cpanel" role="tabpanel" id="everyday" aria-labelledby="tab-everyday" style="--c:#6B4429;--t:#F4EDE7"><div class="cp-head"><h3>Everyday cooking & baking</h3><p>4 collections, 418 recipes</p></div><div class="cp-rows"><a class="crow" href="instant-pot-recipes.html"><span class="cr-th cr-emo" style="background:#F4EDE7" aria-hidden="true">🥘</span><span class="cr-txt"><span class="cr-title">Instant Pot Recipes</span><span class="cr-tag">Fast pressure-cooker meals and bowls</span></span><span class="cr-n"><b>100</b>recipes</span></a><a class="crow" href="non-vegetarian.html"><span class="cr-th cr-emo" style="background:#F4EDE7" aria-hidden="true">🍗</span><span class="cr-txt"><span class="cr-title">Non-Vegetarian</span><span class="cr-tag">Chicken, beef and seafood dishes</span></span><span class="cr-n"><b>85</b>recipes</span></a><a class="crow" href="baking-desserts.html"><span class="cr-th cr-emo" style="background:#F4EDE7" aria-hidden="true">🧁</span><span class="cr-txt"><span class="cr-title">Baking &amp; Desserts</span><span class="cr-tag">Cakes, bakes and sweet breakfast treats</span></span><span class="cr-n"><b>133</b>recipes</span></a><a class="crow" href="dry-mix-pantry.html"><img class="cr-th" src="collection-dry-mix-thumb.jpg" alt="" loading="lazy" width="560" height="418"><span class="cr-txt"><span class="cr-title">Dry Mix Pantry &amp; Gifts in a Jar<span class="cr-new">New</span></span><span class="cr-tag">100 homemade seasoning, baking, soup and drink mixes</span></span><span class="cr-n"><b>100</b>recipes</span></a></div></section>
+    <p class="br-all"><button type="button" id="show-all" aria-pressed="false">See all 20 collections</button></p>
+  </section>
 
-  
   <div class="cta">
     <h3>Get all 1,100+ recipes in the app</h3>
     <p>Cook hands-free with audio instructions, save favorites, build grocery lists, and search every recipe &mdash; free in the All-in-One Recipes Cookbook app.</p>
@@ -176,7 +248,7 @@
     <div class="note">1,100+ recipes &middot; grocery lists &middot; audio cook-along</div>
   </div>
   
-  <div class="signup">
+  <div class="signup" id="signup">
     <h3>Get free recipes &amp; cooking tips</h3>
     <p>Join our kitchen newsletter for new recipes, step-by-step guides, and tasty surprises &mdash; straight to your inbox. No spam, unsubscribe anytime.</p>
     <form action="https://assets.mailerlite.com/jsonp/2451268/forms/190510938550437612/subscribe" method="post" target="ml_iframe_cb" onsubmit="setTimeout(function(){document.getElementById('ml-ok-cb').style.display='block';},600)">
@@ -282,5 +354,56 @@ function closeStoreModal(){ var m=document.getElementById('store-modal'); if(m) 
   </a>
 </div>
 
+
+<script>
+/* category tabs: one category at a time, deep links like index.html#party */
+(function(){
+  var root=document.getElementById('browse'); if(!root) return;
+  var tabs=[].slice.call(root.querySelectorAll('[role="tab"]'));
+  var panels=[].slice.call(root.querySelectorAll('[role="tabpanel"]'));
+  var bar=root.querySelector('.ctabs-wrap'), allBtn=document.getElementById('show-all');
+  var allLabel=allBtn.textContent;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function showAll(on){
+    root.classList.toggle('show-all',on);
+    allBtn.setAttribute('aria-pressed',on?'true':'false');
+    allBtn.textContent=on?'Show one category at a time':allLabel;
+  }
+  function select(id,scroll){
+    var found=false;
+    tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id; if(on) found=true;
+      t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1;});
+    if(!found) return false;
+    panels.forEach(function(p){p.hidden=p.id!==id;});
+    showAll(false);
+    if(history.replaceState) history.replaceState(null,'','#'+id);
+    if(scroll){
+      var top=bar.getBoundingClientRect().top;
+      if(top<0||top>window.innerHeight*0.6){
+        window.scrollTo({top:window.pageYOffset+root.getBoundingClientRect().top-8,behavior:reduce?'auto':'smooth'});
+      }
+    }
+    return true;
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(e){e.preventDefault();select(t.getAttribute('aria-controls'),true);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,j=null;
+      if(k==='ArrowRight') j=(i+1)%tabs.length; else if(k==='ArrowLeft') j=(i-1+tabs.length)%tabs.length;
+      else if(k==='Home') j=0; else if(k==='End') j=tabs.length-1;
+      if(j!==null){e.preventDefault();tabs[j].focus();select(tabs[j].getAttribute('aria-controls'),false);}
+    });
+  });
+  allBtn.addEventListener('click',function(){
+    var on=!root.classList.contains('show-all');
+    showAll(on);
+    if(on) panels.forEach(function(p){p.hidden=false;});
+    else select((tabs.filter(function(t){return t.getAttribute('aria-selected')==='true';})[0]||tabs[0]).getAttribute('aria-controls'),true);
+  });
+  var h=(location.hash||'').slice(1);
+  if(!(h&&select(h,false))) select(tabs[0].getAttribute('aria-controls'),false);
+  else setTimeout(function(){root.scrollIntoView();},0);
+})();
+</script>
 </body>
 </html>
