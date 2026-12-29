@@ -147,6 +147,19 @@
     .facts .k,.facts .v{border:none;padding:0}
     .facts .v{margin-top:2px}
   }
+  /* rows of book covers */
+  .morebooks{margin:26px 0 38px;text-align:center}
+  .morebooks h3{color:var(--orange);font-size:22px;margin:0 0 16px}
+  .morebooks ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 14px}
+  .morebooks li{margin:0;flex:0 1 138px}
+  .morebooks li a{display:block;text-decoration:none;color:var(--ink)}
+  .morebooks .mb-pic{display:flex;align-items:flex-end;height:190px;justify-content:center}
+  .morebooks img{display:block;max-width:100%;max-height:190px;width:auto;height:auto;border-radius:4px;box-shadow:0 6px 16px rgba(44,36,32,.22)}
+  .morebooks b{display:block;margin-top:12px;font-size:16px;line-height:1.3}
+  .morebooks span.mb-go{display:block;margin-top:4px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:700;color:#C44E20;text-decoration:underline;text-underline-offset:3px}
+  .morebooks p{margin:20px 0 0;font-size:17px}
+  .morebooks p a{color:#C44E20;font-weight:700}
+  @media(max-width:520px){.morebooks ul{gap:22px 12px}.morebooks li{flex:0 0 calc(33.333% - 8px)}.morebooks .mb-pic{height:150px}.morebooks img{max-height:150px}.morebooks b{font-size:15px}.morebooks span.mb-go{font-size:13px;white-space:nowrap}}
 </style>
 
 </head>
@@ -210,6 +223,16 @@
     </div>
   </div>
 
+  <!-- book covers -->
+  <div class="morebooks">
+    <h3>More books like this</h3>
+    <ul>
+      <li><a href="https://www.amazon.com/dp/B0HX1XKD8S" target="_blank" rel="noopener"><span class="mb-pic"><img src="books/slow.webp" width="300" height="400" alt="" loading="lazy"></span><b>Slow Cooker Recipes Cookbook for Seniors</b><span class="mb-go">View on Amazon</span></a></li>
+      <li><a href="https://www.amazon.com/dp/B0HT8C6K3S" target="_blank" rel="noopener"><span class="mb-pic"><img src="books/airfryer.webp" width="300" height="388" alt="" loading="lazy"></span><b>Air Fryer Recipes Cookbook for Seniors</b><span class="mb-go">View on Amazon</span></a></li>
+      <li><a href="https://www.amazon.com/dp/B0HXFP97H8" target="_blank" rel="noopener"><span class="mb-pic"><img src="books/bakesen.webp" width="300" height="400" alt="" loading="lazy"></span><b>Baking for Seniors Cookbook</b><span class="mb-go">View on Amazon</span></a></li>
+    </ul>
+    <p><a href="https://planmytravelapp.com/#cookbooks">See all 31 cookbooks</a></p>
+  </div>
 
   <div class="signup">
     <h3>Get free recipes &amp; cooking tips</h3>
