@@ -202,6 +202,8 @@
 
 </head>
 <body>
+<!-- link to the main site -->
+<a href="https://planmytravelapp.com/" style="display:block;margin:0;padding:11px 16px;background:#fff;color:#2046C8;border-bottom:3px solid #2046C8;font:700 15px/1.4 'Trebuchet MS',Verdana,system-ui,sans-serif;letter-spacing:0;text-align:center;text-decoration:none;text-transform:none">Part of <span style="text-decoration:underline;text-underline-offset:3px">Cook, Read &amp; Play</span>: cookbooks, puzzles, games and more</a>
 <!-- ============================================================
      HERO CAROUSEL — replace your existing <header class="hero">...</header>
      with this block. Upload the 5 posters to the repo as:
@@ -229,7 +231,7 @@
 <!-- ===== Quick actions + category tabs (site reorganised Nov 2026) ===== -->
   <div class="quick" aria-label="Quick links">
     <a class="qk" href="#" onclick="goToStore(event)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span>Get the free app</span></a>
-    <a class="qk" href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM?tag=cookbook090e-21" target="_blank" rel="noopener sponsored"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.8-1.3 5.5-1.3 8 .5v14c-2.5-1.8-5.2-1.8-8-.5zM20 5.5c-2.8-1.3-5.5-1.3-8 .5v14c2.5-1.8 5.2-1.8 8-.5z"/></svg><span>Our cookbooks</span></a>
+    <a class="qk" href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.8-1.3 5.5-1.3 8 .5v14c-2.5-1.8-5.2-1.8-8-.5zM20 5.5c-2.8-1.3-5.5-1.3-8 .5v14c2.5-1.8 5.2-1.8 8-.5z"/></svg><span>Our cookbooks</span></a>
     <a class="qk" href="#signup"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span>Recipes by email</span></a>
   </div>
 
@@ -269,16 +271,15 @@
       <div class="ac-k">Also from our kitchen</div>
       <h3>Cookbooks on Amazon by Cullen Cooke Berry</h3>
       <p>Holiday, Thanksgiving, Christmas, kids, teens, seniors, pantry mixes, baking, salads &amp; more &mdash; the full collection on Amazon.</p>
-      <a class="ac-btn" href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM?tag=cookbook090e-21" target="_blank" rel="noopener sponsored">Browse the cookbooks &rarr;</a>
+      <a class="ac-btn" href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM" target="_blank" rel="noopener">Browse the cookbooks &rarr;</a>
     </div>
   </div>
 
-  <div class="crosspromo"><h3>More from our studio</h3><div class="cp-grid"><a href="https://publicationsholiday-design.github.io/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087"><span class="cp-name">Plan My Travel App</span><span class="cp-tag">iOS app</span></a><a href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks?tag=cookbook090e-21"><span class="cp-name">Puzzle Books on Amazon</span><span class="cp-tag">Brain teasers &amp; fun</span></a><a href="https://publicationsholiday-design.github.io/numastra-site/"><span class="cp-name">Numastra</span><span class="cp-tag">Your daily prediction</span></a></div></div>
+  <div class="crosspromo"><h3>More from our studio</h3><div class="cp-grid"><a href="https://publicationsholiday-design.github.io/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087"><span class="cp-name">Plan My Travel App</span><span class="cp-tag">iOS app</span></a><a href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks"><span class="cp-name">Puzzle Books on Amazon</span><span class="cp-tag">Brain teasers &amp; fun</span></a><a href="https://publicationsholiday-design.github.io/numastra-site/"><span class="cp-name">Numastra</span><span class="cp-tag">Your daily prediction</span></a></div></div>
 </main>
 <footer>
   <p>All-in-One Recipes Cookbook &middot; 1,100+ recipes for every kitchen.<br>
   <a href="#" onclick="goToStore(event)">Get the app</a></p>
-<p class="affnote">As an Amazon Associate we earn from qualifying purchases.</p>
 </footer>
 
 <script>
@@ -369,14 +370,14 @@ function closeStoreModal(){ var m=document.getElementById('store-modal'); if(m) 
     allBtn.setAttribute('aria-pressed',on?'true':'false');
     allBtn.textContent=on?'Show one category at a time':allLabel;
   }
-  function select(id,scroll){
+  function select(id,scroll,quiet){
     var found=false;
     tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id; if(on) found=true;
       t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1;});
     if(!found) return false;
     panels.forEach(function(p){p.hidden=p.id!==id;});
     showAll(false);
-    if(history.replaceState) history.replaceState(null,'','#'+id);
+    if(!quiet&&history.replaceState) history.replaceState(null,'','#'+id);
     if(scroll){
       var top=bar.getBoundingClientRect().top;
       if(top<0||top>window.innerHeight*0.6){
@@ -401,7 +402,7 @@ function closeStoreModal(){ var m=document.getElementById('store-modal'); if(m) 
     else select((tabs.filter(function(t){return t.getAttribute('aria-selected')==='true';})[0]||tabs[0]).getAttribute('aria-controls'),true);
   });
   var h=(location.hash||'').slice(1);
-  if(!(h&&select(h,false))) select(tabs[0].getAttribute('aria-controls'),false);
+  if(!(h&&select(h,false))) select(tabs[0].getAttribute('aria-controls'),false,true);
   else setTimeout(function(){root.scrollIntoView();},0);
 })();
 </script>
