@@ -21,16 +21,16 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:18px}
+  body{font-family:var(--text);color:var(--ink);background:var(--paper);line-height:1.7;font-size:18px}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
   header.hero{background:linear-gradient(150deg,rgba(232,97,44,.86) 0%,rgba(196,78,32,.82) 60%,rgba(78,138,63,.78) 130%),url("hero-bg.jpg") center/cover no-repeat;color:#fff;padding:60px 0 52px;text-align:center}
-  .eyebrow{font-family:'Helvetica Neue',Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;opacity:.9;margin-bottom:16px}
+  .eyebrow{font-family:var(--text);letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;opacity:.9;margin-bottom:16px}
   header.hero h1{font-size:38px;line-height:1.15;font-weight:700;max-width:620px;margin:0 auto 14px}
   header.hero p.sub{font-size:18px;opacity:.95;max-width:520px;margin:0 auto;font-style:italic}
   .facts{display:flex;flex-wrap:wrap;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:-26px auto 0;max-width:640px;overflow:hidden;box-shadow:0 8px 30px rgba(44,36,32,.1);position:relative;z-index:2}
   .facts div{flex:1 1 33%;padding:16px 12px;text-align:center;border-right:1px solid var(--line)}
   .facts div:last-child{border-right:none}
-  .facts .k{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .facts .k{font-family:var(--text);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
   .facts .v{font-size:19px;font-weight:700;color:var(--orange)}
   main{padding:46px 0 20px}
   .intro{font-size:19px;margin-bottom:14px}
@@ -42,25 +42,25 @@
   .recipe{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin:24px 0}
   .recipe h3{margin-top:0;color:var(--orange);font-size:24px}
   .meta{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
-  .meta span{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:5px 14px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted)}
+  .meta span{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:5px 14px;font-family:var(--text);font-size:13px;color:var(--muted)}
   .meta b{color:var(--ink)}
-  .recipe h4{font-family:'Helvetica Neue',Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--green);margin:18px 0 8px}
+  .recipe h4{font-family:var(--text);text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--green);margin:18px 0 8px}
   .recipe ul{margin:0 0 6px 20px}
   .recipe ol{margin:0 0 6px 20px}
   .recipe li{margin:6px 0}
   .tips{background:var(--paper);border-left:3px solid var(--green);border-radius:8px;padding:12px 16px;margin:14px 0}
-  .tips .t{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--green);margin-bottom:4px}
+  .tips .t{font-family:var(--text);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--green);margin-bottom:4px}
   /* category grid (homepage) */
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:28px}
   .catcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;transition:transform .15s,box-shadow .15s}
   .catcard:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(44,36,32,.12)}
   .catcard .cc-title{font-size:21px;font-weight:700;color:var(--ink)}
-  .catcard .cc-meta{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:6px}
+  .catcard .cc-meta{font-family:var(--text);font-size:13px;color:var(--muted);margin-top:6px}
   /* CTA */
   .cta{background:linear-gradient(135deg,rgba(232,97,44,.92),rgba(196,78,32,.9)),url("hero-bg.jpg") center/cover no-repeat;color:#fff;border-radius:18px;padding:34px 30px;text-align:center;margin:44px 0 20px}
   .cta h3{color:#fff;font-size:24px;margin-bottom:8px}
   .cta p{opacity:.95;max-width:460px;margin:0 auto 20px}
-  .cta a{display:inline-block;background:#fff;color:var(--orange-d);text-decoration:none;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;padding:15px 34px;border-radius:40px;font-size:16px;transition:transform .15s,box-shadow .15s}
+  .cta a{display:inline-block;background:#fff;color:var(--orange-d);text-decoration:none;font-family:var(--text);font-weight:700;padding:15px 34px;border-radius:40px;font-size:16px;transition:transform .15s,box-shadow .15s}
   .cta a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
   .cta .note{font-size:13px;opacity:.85;margin-top:14px}
   /* signup */
@@ -69,7 +69,7 @@
   .signup p{color:var(--muted);max-width:460px;margin:0 auto 18px;font-size:16px}
   .signup form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:460px;margin:0 auto}
   .signup input[type=email]{flex:1 1 240px;padding:13px 16px;border:1px solid var(--line);border-radius:40px;font-size:16px;font-family:inherit;color:var(--ink)}
-  .signup button{background:var(--green);color:#fff;border:none;border-radius:40px;padding:13px 28px;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:15px;cursor:pointer;transition:transform .15s}
+  .signup button{background:var(--green);color:#fff;border:none;border-radius:40px;padding:13px 28px;font-family:var(--text);font-weight:700;font-size:15px;cursor:pointer;transition:transform .15s}
   .signup button:hover{transform:translateY(-2px)}
   .signup .ok{display:none;color:var(--green);font-weight:700;margin-top:8px}
   .signup .small{font-size:12px;color:var(--muted);margin-top:12px}
@@ -80,10 +80,10 @@
   .cp-grid a{flex:1 1 150px;max-width:210px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s}
   .cp-grid a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(44,36,32,.1)}
   .cp-grid .cp-name{display:block;font-weight:700;color:var(--ink);font-size:15px}
-  .cp-grid .cp-tag{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--muted);margin-top:3px}
+  .cp-grid .cp-tag{display:block;font-family:var(--text);font-size:12px;color:var(--muted);margin-top:3px}
   .related{border-top:1px solid var(--line);margin-top:36px;padding-top:24px}
   .related a{color:var(--orange);text-decoration:none;font-weight:700;border-bottom:1px solid var(--green)}
-  footer{background:#2C2420;color:#C9B8A8;text-align:center;padding:30px 20px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;margin-top:40px}
+  footer{background:#2C2420;color:#C9B8A8;text-align:center;padding:30px 20px;font-family:var(--text);font-size:13px;margin-top:40px}
   footer a{color:#E8945C;text-decoration:none}
   @media(max-width:600px){header.hero h1{font-size:29px}body{font-size:17px}h2{font-size:23px}
     .facts div{flex:1 1 100%;border-right:none;border-bottom:1px solid var(--line)}.facts div:last-child{border-bottom:none}}
@@ -93,12 +93,12 @@
     border:1px solid var(--line);border-left:5px solid #E8612C;border-radius:16px;
     padding:20px 22px;margin:24px 0}
   .bookcp .bc-txt{flex:1 1 auto}
-  .bookcp .bc-k{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;
+  .bookcp .bc-k{font-family:var(--text);font-size:11px;
     letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
   .bookcp h3{font-size:20px;margin:0 0 4px;color:var(--ink)}
   .bookcp p{margin:0 0 12px;color:var(--muted);font-size:15px}
   .bookcp a.bc-btn{display:inline-block;background:#E8612C;color:#fff;
-    text-decoration:none;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;
+    text-decoration:none;font-family:var(--text);font-weight:700;
     padding:11px 22px;border-radius:40px;font-size:14px}
   .bookcp a.bc-btn:hover{background:#C44E20}
   @media(max-width:520px){.bookcp{flex-direction:column;text-align:center;align-items:stretch}}
@@ -116,7 +116,7 @@
 
   /* ===== quick bar + more in this category ===== */
   .qbar{position:sticky;top:0;z-index:30;background:rgba(255,249,243,.97);border-bottom:1px solid var(--line);
-    font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:700}
+    font-family:var(--text);font-size:14px;font-weight:700}
   .qbar .qb-in{max-width:var(--maxw);margin:0 auto;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
   .qbar a{text-decoration:none;color:var(--ink);white-space:nowrap}
   .qb-back{display:inline-flex;align-items:center;gap:4px;padding:6px 2px}
@@ -131,9 +131,9 @@
   .mi-list{display:flex;flex-wrap:wrap;gap:8px}
   .mi-list a{display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line);
     border-left:4px solid var(--c);border-radius:10px;padding:9px 14px;text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
-  .mi-list a small{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:400;font-size:12px;color:var(--muted)}
+  .mi-list a small{font-family:var(--text);font-weight:400;font-size:12px;color:var(--muted)}
   .mi-list a:hover{background:var(--t)}
-  .mi-cats{margin:16px 0 0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;color:var(--muted)}
+  .mi-cats{margin:16px 0 0;font-family:var(--text);font-size:14px;color:var(--muted)}
   .mi-cats a{color:var(--orange);font-weight:700;text-decoration:none;margin-right:12px;white-space:nowrap}
   @media(max-width:600px){
     .qb-act a{padding:6px 11px;font-size:13px}
@@ -152,16 +152,169 @@
   .morebooks .mb-pic{display:flex;align-items:flex-end;height:190px;justify-content:center}
   .morebooks img{display:block;max-width:100%;max-height:190px;width:auto;height:auto;border-radius:4px;box-shadow:0 6px 16px rgba(44,36,32,.22)}
   .morebooks b{display:block;margin-top:12px;font-size:16px;line-height:1.3}
-  .morebooks span.mb-go{display:block;margin-top:4px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:700;color:#C44E20;text-decoration:underline;text-underline-offset:3px}
+  .morebooks span.mb-go{display:block;margin-top:4px;font-family:var(--text);font-size:14px;font-weight:700;color:#C44E20;text-decoration:underline;text-underline-offset:3px}
   .morebooks p{margin:20px 0 0;font-size:17px}
   .morebooks p a{color:#C44E20;font-weight:700}
   @media(max-width:520px){.morebooks ul{gap:22px 12px}.morebooks li{flex:0 0 calc(33.333% - 8px)}.morebooks .mb-pic{height:150px}.morebooks img{max-height:150px}.morebooks b{font-size:15px}.morebooks span.mb-go{font-size:13px;white-space:nowrap}}
 </style>
 
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<style id="crp-theme">
+/* Cook, Read & Play look, shared by the small sites */
+@font-face{font-family:Gabarito;src:url(fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Digits;src:url(fonts/digits-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+30-39}
+@font-face{font-family:Digits;src:url(fonts/digits-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+30-39}
+:root{--cobalt:#2046C8;--deep:#14204D;--butter:#FFD33D;--pale:#FFF2BF;--soft:#FFF2BF;--tag:#EEF1FB;
+  --title:Gabarito,"Trebuchet MS",system-ui,sans-serif;--text:Digits,Atkinson,Verdana,system-ui,sans-serif;
+  --ink:#14204D;--paper:#fff;--card:#fff;--line:#D5DCF3;--muted:#454F78;--maxw:860px;--orange:#2046C8;--orange-d:#14204D;--green:#2046C8;--hero:#FFD33D;--hero-ink:#14204D;--facts-bg:#14204D;--facts-ink:#fff;--facts-k:#C5CCEB;--facts-line:rgba(255,255,255,.22);--page:#fff}
+body{font-family:var(--text);line-height:1.6;background:var(--page);overflow-x:clip}
+h1,h2,h3,h4,summary{font-family:var(--title);text-wrap:balance}
+h2{font-size:clamp(27px,3.4vw,36px);font-weight:800;line-height:1.1;margin:48px 0 10px}
+h3{font-weight:750;line-height:1.15}
+a{text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px}
+
+/* site header */
+.crp-top{background:#fff;border-bottom:3px solid var(--cobalt)}
+.crp-top>div{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:8px 24px;min-height:62px}
+.crp-brand{font:850 25px/1 var(--title);color:#2046C8;text-decoration:none;white-space:nowrap}
+.crp-top nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.crp-top nav::-webkit-scrollbar{display:none}
+.crp-top nav a{flex:none;padding:10px;font:400 16px/1.2 var(--text);color:#14204D;text-decoration:none;border-radius:8px;white-space:nowrap}
+.crp-top nav a:hover{background:#FFF2BF}
+.crp-top nav a[aria-current]{font-weight:700;color:#2046C8}
+@media(max-width:900px){.crp-top>div{flex-wrap:wrap;gap:0;padding-top:13px}.crp-top nav{margin:3px -20px 0;padding:0 10px;width:calc(100% + 40px)}}
+
+/* page top */
+header.hero{background:var(--hero);color:var(--hero-ink);padding:50px 0 60px;text-align:left}
+header.hero h1{font:850 clamp(34px,5.2vw,56px)/1.04 var(--title);letter-spacing:-.015em;max-width:15em;margin:0 0 14px}
+header.hero p.sub{font-style:normal;font-size:19px;line-height:1.5;opacity:1;max-width:34em;margin:0}
+.eyebrow{font:700 17px/1.3 var(--text);letter-spacing:0;text-transform:none;opacity:1;margin-bottom:12px}
+.facts{margin:-28px 0 0;max-width:640px;border:0;border-radius:10px;box-shadow:none;background:var(--facts-bg)}
+.facts div{border-color:var(--facts-line);text-align:left;padding:14px 18px}
+.facts .k{font-size:15px;letter-spacing:0;text-transform:none;color:var(--facts-k);margin:0}
+.facts .v{font:800 22px/1.2 var(--title);color:var(--facts-ink)}
+.qbar{background:var(--page);border-bottom:1px solid var(--line);font-size:16px}
+.qb-back svg{stroke:currentColor}
+.qb-act a{border:2px solid var(--line);border-radius:10px;background:none;font-family:var(--title)}
+.qb-act a.qb-app{background:var(--butter);border-color:var(--butter);color:var(--deep)}
+.hero-carousel{border-radius:10px;box-shadow:none}
+.hero-dots span{background:var(--line)}
+
+/* content */
+.intro{font-size:20px}
+.intro strong{color:inherit}
+.recipe,.strategy,.feature,.booknext,.signup,details,.catcard,.citycard,.pcard,.cp-grid a,.bn-list a,.budgetgrid .b{border-radius:12px;border:2px solid var(--line);box-shadow:none}
+.catcard:hover,.citycard:hover,.pcard:hover,.cp-grid a:hover,.bn-list a:hover{transform:none;box-shadow:none;border-color:var(--cobalt)}
+.recipe h3{font-size:28px;color:var(--ink)}
+.recipe h4,.tips .t,.bookcp .bc-k,.authorcp .ac-k,.budgetgrid .b .lvl,.cc-country{text-transform:none;letter-spacing:0}
+.recipe h4{font:750 20px/1.2 var(--title);color:var(--cobalt);margin:22px 0 8px}
+.meta span{border:0;border-radius:8px;background:var(--tag);color:var(--ink);font-size:15px}
+.tips{background:var(--soft);border:0;border-radius:10px}
+.tips .t{font:750 17px/1.3 var(--title);color:var(--ink)}
+.cat-poster{border:0;border-radius:12px;background:var(--soft)}
+.cta{background:var(--cta,#14204D);border-radius:12px;padding:38px 30px}
+.cta h3{font-size:28px}
+.cta a{background:var(--butter);color:var(--deep);border-radius:10px;font:750 19px/1.2 var(--title);padding:15px 26px}
+.cta a:hover{transform:none;box-shadow:none;background:#FFE07A}
+.cta .note{font-size:15px;opacity:1}
+.bookcp,.authorcp{background:var(--soft);border:0;border-radius:12px;padding:24px 26px}
+.bookcp .bc-k,.authorcp .ac-k{font-size:16px;font-weight:700;color:var(--ink)}
+.bookcp h3,.authorcp h3{font-size:25px;margin-bottom:6px}
+.bookcp p,.authorcp p{color:var(--ink);font-size:17px}
+.bookcp a.bc-btn,.authorcp a.ac-btn{background:var(--cobalt);color:#fff;border-radius:10px;font:750 17px/1.2 var(--title);padding:13px 22px}
+.bookcp a.bc-btn:hover,.authorcp a.ac-btn:hover{background:var(--deep)}
+.signup h3,.booknext h3,.strategy h3,.related h3,.crosspromo h3,.morebooks h3{color:var(--ink);font-size:25px}
+.signup input[type=email]{border:2px solid var(--line);border-radius:10px}
+.signup button{background:var(--cobalt);border-radius:10px;font:750 17px/1.2 var(--title)}
+.signup button:hover{transform:none;background:var(--deep)}
+.signup .small,.bn-disc{font-size:14px;opacity:1}
+.cp-grid .cp-name,.cc-title,.cc-city,.cr-title,.bn-body .bn-name,.mi-list a{font-family:var(--title)}
+.cp-grid .cp-tag,.catcard .cc-meta,.cc-meta,.bn-body .bn-tag{font-size:14px}
+.related a{border-bottom:0;text-decoration:underline}
+.morein h3{color:var(--ink)}
+.mi-list a{border:2px solid var(--line);border-radius:10px}
+.mi-list a:hover{background:var(--soft);border-color:var(--cobalt)}
+.mi-cats{font-size:16px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.mi-cats a{margin-right:0}
+.morebooks ul{gap:22px 0}
+.morebooks li{flex:0 1 150px}
+.morebooks .mb-pic{padding:0 8px;border-bottom:7px solid var(--cobalt)}
+.morebooks img{border-radius:2px 2px 0 0;box-shadow:none}
+.morebooks b{font-family:var(--title);padding:0 6px}
+.morebooks span.mb-go,.morebooks p a{color:var(--cobalt)}
+
+/* travel pages */
+h2 .daytag{border-radius:8px;font:700 16px/1.2 var(--title);letter-spacing:0;padding:6px 12px}
+h2 .theme{font-style:normal;font-family:var(--text)}
+.time{font:700 17px/1.3 var(--title);letter-spacing:0}
+.budgetgrid .b .lvl{font-size:15px}
+.budgetgrid .b .amt{font-family:var(--title);font-size:28px;color:var(--ink)}
+.bn-go{background:var(--butter);color:var(--deep);font:750 15px/1.2 var(--title);border-radius:8px}
+.bn-check{border-radius:6px}
+details summary{font-size:20px}
+details summary::after{color:var(--cobalt)}
+.citycard .cc-country,.cc-country{font-size:15px;font-weight:700}
+
+/* recipe home page */
+.hero-split .wrap{max-width:1040px;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:center}
+.hero-split{padding:34px 0 38px}
+.hero-split .hero-carousel{width:270px;height:auto;aspect-ratio:2/3;max-height:none;background:none;border-radius:10px}
+.hero-split .hc-slide{background-size:cover}
+.hero-split .hc-dots{bottom:10px}
+.quick{margin-top:30px}
+.qk{border:2px solid var(--line);border-radius:10px;font-family:var(--title);font-size:17px}
+.qk:first-child{background:var(--cobalt);border-color:var(--cobalt)}
+.qk:first-child:hover{background:var(--deep)}
+.br-h{text-align:left}.br-sub{text-align:left;margin-left:0;font-size:18px}
+.ctabs-wrap{background:var(--page)}
+.ctabs a,.cpanel,.morein,.mi-list a{--c:#2046C8!important;--t:#FFF2BF!important}
+.ctabs{gap:8px}
+.ctabs a,.ctabs a[aria-selected="true"]{border:2px solid var(--cobalt);border-radius:10px;font:700 18px/1 var(--title);padding:14px 6px;color:var(--cobalt)}
+.ctabs a[aria-selected="true"]{color:#fff}
+.ct-emo{display:none}
+.cpanel{border:0;border-radius:0;padding:0;margin-top:10px}
+.cp-head{border-bottom:3px solid var(--cobalt);padding-top:16px}
+.cp-head h3{color:var(--ink);font-size:26px}
+.cp-head p{font-size:15px}
+.cr-th{border-radius:8px;background:var(--soft)}
+.cr-emo{background:var(--soft);border-radius:8px;width:64px;height:64px;font-size:30px}
+.cr-new{background:var(--butter);color:var(--deep);border-radius:6px;font-size:13px}
+.cr-tag{font-size:15px}
+.cr-n{font-size:13px}.cr-n b{font:800 22px/1.1 var(--title)}
+.br-all button{border-bottom:0;text-decoration:underline;text-underline-offset:3px;font:700 18px/1.3 var(--text);color:var(--cobalt)}
+.browse.show-all .ctabs a[aria-selected="true"]{color:var(--cobalt);border-color:var(--cobalt)}
+
+/* page bottom */
+.crosspromo h3{text-align:left}.cp-grid{justify-content:flex-start}
+footer{background:var(--cobalt);color:#fff;font-size:16px;padding:38px 20px;margin-top:56px}
+footer a{color:#fff;text-decoration:underline}
+.crp-foot{margin-top:14px}
+@media(max-width:760px){
+  .hero-split .wrap{grid-template-columns:1fr;gap:22px}
+  .hero-split .hero-carousel{width:min(62vw,250px);margin:0 auto}
+  .cr-emo{width:76px;height:76px;font-size:36px}
+}
+@media(max-width:600px){
+  header.hero{padding:34px 0 46px}
+  .facts>div{flex:1 1 0;border-bottom:0;border-right:1px solid var(--facts-line)}.facts>div:last-child{border-right:0}
+  .facts .k,.facts .v{border:0;padding:0}.facts .k{font-size:14px}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}.citycard{padding:14px}.cc-city{font-size:19px}
+  .morebooks li{flex:0 0 33.333%}.morebooks .mb-pic{padding:0 5px}
+  .facts{margin-top:-22px}
+  .facts>div{padding:11px 12px}
+  .facts .v{font-size:18px}
+  .ctabs{gap:5px}.ctabs a,.ctabs a[aria-selected="true"]{font-size:15px;padding:13px 2px}
+  .recipe{padding:20px 18px}
+  .qbar{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 <!-- link to the main site -->
-<a href="https://planmytravelapp.com/" style="display:block;margin:0;padding:11px 16px;background:#fff;color:#2046C8;border-bottom:3px solid #2046C8;font:700 15px/1.4 'Trebuchet MS',Verdana,system-ui,sans-serif;letter-spacing:0;text-align:center;text-decoration:none;text-transform:none">Part of <span style="text-decoration:underline;text-underline-offset:3px">Cook, Read &amp; Play</span>: cookbooks, puzzles, games and more</a>
+<div class="crp-top"><div><a class="crp-brand" href="https://planmytravelapp.com/">Cook, Read &amp; Play</a><nav aria-label="Cook, Read &amp; Play"><a href="https://planmytravelapp.com/#cookbooks" aria-current="true">Cookbooks</a><a href="https://planmytravelapp.com/#puzzles">Puzzle books</a><a href="https://planmytravelapp.com/#games">Games</a><a href="https://planmytravelapp.com/#apps">Apps</a><a href="https://planmytravelapp.com/#stories">Mysteries and romance</a><a href="https://planmytravelapp.com/#kids">Kids</a></nav></div></div>
 <nav class="qbar" aria-label="Quick links"><div class="qb-in"><a class="qb-back" href="index.html#party"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>All recipes</a><span class="qb-act"><a href="#book">The book</a><a class="qb-app" href="#" onclick="goToStore(event)">Get the app</a></span></div></nav>
 
 <header class="hero">
@@ -252,14 +405,15 @@ For Finishing:</li><li>1/4 cup assorted sprinkles, chopped nuts, freeze-dried be
 
 
   <nav class="morein" aria-labelledby="mi-h" style="--c:#C44E20;--t:#FCEEE7"><h3 id="mi-h">More party recipes</h3><div class="mi-list"><a href="food-for-thought.html">Food for Thought Party Bites<small>29 recipes</small></a><a href="soccer-game-day.html">Soccer Game-Day Recipes<small>31 recipes</small></a></div><p class="mi-cats">Other categories: <a href="index.html#holidays">Holidays</a><a href="index.html#family">Family</a><a href="index.html#healthy">Healthy</a><a href="index.html#everyday">Everyday</a><a href="index.html">All recipes</a></p></nav>
-  <div class="crosspromo"><h3>More from our studio</h3><div class="cp-grid"><a href="https://publicationsholiday-design.github.io/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087"><span class="cp-name">Plan My Travel App</span><span class="cp-tag">iOS app</span></a><a href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks"><span class="cp-name">Puzzle Books on Amazon</span><span class="cp-tag">Brain teasers &amp; fun</span></a></div></div>
+  <div class="crosspromo"><h3>More from our studio</h3><div class="cp-grid"><a href="https://planmytravelapp.com/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087"><span class="cp-name">Plan My Travel App</span><span class="cp-tag">iOS app</span></a><a href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks"><span class="cp-name">Puzzle Books on Amazon</span><span class="cp-tag">Brain teasers &amp; fun</span></a></div></div>
 
-  <div class="crosspromo"><h3>More from Holiday Publications</h3><div class="cp-grid"><a href="https://publicationsholiday-design.github.io/"><span class="cp-name">All our apps &amp; books</span><span class="cp-tag">Studio home</span></a><a href="https://publicationsholiday-design.github.io/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://publicationsholiday-design.github.io/numastra-site/"><span class="cp-name">Numastra</span><span class="cp-tag">Your daily reading</span></a><a href="https://publicationsholiday-design.github.io/detective-hutch-site/"><span class="cp-name">Detective Hutch</span><span class="cp-tag">Cryptogram mysteries</span></a></div></div>
+  <div class="crosspromo"><h3>More from Cook, Read &amp; Play</h3><div class="cp-grid"><a href="https://planmytravelapp.com/"><span class="cp-name">All our apps &amp; books</span><span class="cp-tag">Studio home</span></a><a href="https://planmytravelapp.com/Planmytravel-site/"><span class="cp-name">Plan My Travel</span><span class="cp-tag">City itineraries worldwide</span></a><a href="https://planmytravelapp.com/numastra-site/"><span class="cp-name">Numastra</span><span class="cp-tag">Your daily reading</span></a><a href="https://planmytravelapp.com/detective-hutch-site/"><span class="cp-name">Detective Hutch</span><span class="cp-tag">Cryptogram mysteries</span></a></div></div>
 </main>
 
 <footer>
   <p>All-in-One Recipes Cookbook &middot; 1,100+ recipes for every kitchen.<br>
   <a href="#" onclick="goToStore(event)">Get the app</a> &middot; <a href="index.html">All categories</a></p>
+  <p class="crp-foot">Part of <a href="https://planmytravelapp.com/">Cook, Read &amp; Play</a>: cookbooks, puzzles, games and more.<br>Books by Holiday Publications. Games and apps by Rhyme Puzzle Studio.</p>
 </footer>
 
 <script>
@@ -280,17 +434,17 @@ function goToStore(e){
             align-items:center;justify-content:center;padding:20px">
   <div style="background:#fff;border-radius:18px;max-width:380px;width:100%;
               padding:28px 26px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);
-              font-family:'Helvetica Neue',Arial,sans-serif">
-    <h3 style="font-family:Georgia,serif;color:#E8612C;font-size:22px;margin:0 0 6px">Get the app</h3>
-    <p style="color:#7A6E64;font-size:15px;margin:0 0 20px">Choose your device to download free.</p>
+              font-family:var(--text)">
+    <h3 style="font-family:var(--title);color:#2046C8;font-size:22px;margin:0 0 6px">Get the app</h3>
+    <p style="color:#454F78;font-size:15px;margin:0 0 20px">Choose your device to download free.</p>
     <a href="https://apps.apple.com/us/app/all-in-one-recipes-cookbook/id6773658362" target="_blank" rel="noopener"
-       style="display:block;background:#111;color:#fff;text-decoration:none;font-weight:700;
-              padding:14px;border-radius:40px;margin-bottom:12px;font-size:15px"> Download on the App Store</a>
+       style="display:block;background:#14204D;color:#fff;text-decoration:none;font-weight:700;
+              padding:14px;border-radius:10px;margin-bottom:12px;font-size:15px"> Download on the App Store</a>
     <a href="https://play.google.com/store/apps/details?id=com.hk.cookbook_app" target="_blank" rel="noopener"
-       style="display:block;background:#E8612C;color:#fff;text-decoration:none;font-weight:700;
-              padding:14px;border-radius:40px;font-size:15px">&#9654; Get it on Google Play</a>
+       style="display:block;background:#2046C8;color:#fff;text-decoration:none;font-weight:700;
+              padding:14px;border-radius:10px;font-size:15px">&#9654; Get it on Google Play</a>
     <button onclick="closeStoreModal()"
-       style="margin-top:16px;background:none;border:none;color:#7A6E64;font-size:13px;
+       style="margin-top:16px;background:none;border:none;color:#454F78;font-size:13px;
               cursor:pointer;text-decoration:underline">Maybe later</button>
   </div>
 </div>
